@@ -2,7 +2,7 @@
 date = '2026-12-19T21:27:05+02:00'
 draft = false
 title = 'VadelmaDX – From Pocket Radio to DXing Companion'
-tags: [“VadelmaDX”, “ATS-MINI”, “FM-DX”, “Firmware”, “RDS”]
+tags = [“VadelmaDX”, “ATS-MINI”, “FM-DX”, “Firmware”, “RDS”]
 +++
 
 ⸻
