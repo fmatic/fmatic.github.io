@@ -5,9 +5,6 @@ title = 'VadelmaDX – From Pocket Radio to DXing Companion'
 tags = [“VadelmaDX”, “ATS-MINI”, “FM-DX”, “Firmware”, “RDS”]
 +++
 
-⸻
-
-
 The VadelmaDX firmware project is progressing nicely! What started as an experiment with the affordable ATS-MINI V4 has gradually evolved into a dedicated tool designed with DX listeners in mind.
 
 For now, development is focused on FM DXing, building and refining one feature at a time.
